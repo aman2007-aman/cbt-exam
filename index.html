@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<title>CBT Practice – Student Login</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#12263A; --paper:#EEF2F6; --card:#FFFFFF; --teal:#0F5C63; --teal-d:#0A4349;
+    --amber:#E8A33D; --line:#CBD5DF; --muted:#5B6B7A; --err:#B3261E;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    font-family:"Mukta",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background:var(--paper); color:var(--ink); min-height:100vh;
+    display:flex; align-items:center; justify-content:center; padding:20px;
+  }
+  .wrap{width:100%; max-width:420px}
+  h1{font-size:28px; line-height:1.15; margin:0 0 6px; font-weight:800}
+  .sub{color:var(--muted); margin:0 0 22px; font-size:16px}
+  .panel{background:var(--card); border:2px solid var(--ink); border-radius:6px; padding:22px}
+  label{display:block; font-weight:600; margin:0 0 6px; font-size:15px}
+  input{
+    width:100%; font:inherit; font-size:18px; padding:12px 14px; margin-bottom:16px;
+    border:2px solid var(--line); border-radius:4px; background:#fff; color:var(--ink);
+  }
+  input:focus{outline:3px solid var(--amber); outline-offset:1px; border-color:var(--ink)}
+  button{
+    width:100%; font:inherit; font-weight:800; font-size:18px; padding:13px;
+    background:var(--teal); color:#fff; border:2px solid var(--ink); border-radius:4px; cursor:pointer;
+  }
+  button:hover{background:var(--teal-d)}
+  button:focus-visible{outline:3px solid var(--amber); outline-offset:2px}
+  button:disabled{opacity:.6; cursor:wait}
+  button.ghost{background:transparent; color:var(--ink); margin-top:12px}
+  button.ghost:hover{background:#E1E8EF}
+  .err{color:var(--err); font-weight:600; min-height:22px; margin:-4px 0 10px}
+  .hide{display:none}
+
+  /* Admit card: the one memorable element */
+  .admit{background:var(--card); border:2px solid var(--ink); border-radius:6px; overflow:hidden}
+  .admit-top{background:var(--teal); color:#fff; padding:10px 16px; font-weight:800; letter-spacing:.2px}
+  .admit-body{display:flex; gap:16px; padding:18px 16px; align-items:flex-start}
+  .photo{
+    width:112px; height:140px; flex:none; border:2px solid var(--ink); background:#E1E8EF;
+    display:flex; align-items:center; justify-content:center; font-size:40px; font-weight:800; color:var(--muted);
+    overflow:hidden;
+  }
+  .photo img{width:100%; height:100%; object-fit:cover; display:block}
+  .meta dt{font-size:14px; color:var(--muted); margin:0}
+  .meta dd{margin:0 0 10px; font-size:20px; font-weight:800; word-break:break-word}
+  .admit-foot{border-top:2px dashed var(--line); padding:12px 16px; color:var(--muted); font-size:15px}
+  .admit-actions{padding:0 16px 16px}
+  .start{background:var(--amber); color:var(--ink)}
+  .start:hover{background:#d6932c}
+  .note{color:var(--muted); font-size:14px; margin-top:12px; text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- Login -->
+  <section id="loginView">
+    <h1>Student Login</h1>
+    <p class="sub">Apna mobile number aur password daalo.</p>
+    <div class="panel">
+      <label for="mobile">Mobile number</label>
+      <input id="mobile" type="tel" inputmode="numeric" maxlength="10" autocomplete="username" placeholder="10 digit number">
+      <label for="password">Password</label>
+      <input id="password" type="password" autocomplete="current-password" placeholder="Password">
+      <div id="err" class="err" role="alert"></div>
+      <button id="loginBtn">Login</button>
+    </div>
+  </section>
+
+  <!-- Admit card after login -->
+  <section id="cardView" class="hide">
+    <div class="admit">
+      <div class="admit-top">CBT Practice – Student ID</div>
+      <div class="admit-body">
+        <div class="photo" id="photo"></div>
+        <dl class="meta">
+          <dt>Name</dt><dd id="sName">–</dd>
+          <dt>Mobile</dt><dd id="sMobile">–</dd>
+        </dl>
+      </div>
+      <div class="admit-foot">Photo aur naam check karo. Galat ho to apne teacher ko batao.</div>
+      <div class="admit-actions">
+        <button class="start" id="startBtn">Exam shuru karo</button>
+        <button class="ghost" id="logoutBtn">Logout</button>
+        <p class="note" id="startNote"></p>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+  const SUPABASE_URL = "https://cprngklbxbjybebbhnsa.supabase.co";
+  const SUPABASE_KEY = "sb_publishable_xPp122ChZg1lqNCWiyMkKA_yof6Pyo3";
+  const EMAIL_DOMAIN = "@myexam.com";
+
+  const sb = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+  const $ = (id) => document.getElementById(id);
+
+  function showErr(msg){ $("err").textContent = msg || ""; }
+
+  async function showCard(user){
+    $("loginView").classList.add("hide");
+    $("cardView").classList.remove("hide");
+
+    const { data: s } = await sb.from("students").select("name,mobile").eq("id", user.id).single();
+    const name = (s && s.name) || "–";
+    $("sName").textContent = name;
+    $("sMobile").textContent = (s && s.mobile) || "–";
+
+    const box = $("photo");
+    box.textContent = name.trim().charAt(0).toUpperCase() || "?";
+    const { data: p } = await sb.storage.from("student-photos").createSignedUrl(user.id + ".jpg", 300);
+    if (p && p.signedUrl) {
+      const img = new Image();
+      img.alt = "Student photo";
+      img.onload = () => { box.textContent = ""; box.appendChild(img); };
+      img.src = p.signedUrl;
+    }
+  }
+
+  async function login(){
+    showErr("");
+    const mobile = $("mobile").value.trim();
+    const password = $("password").value;
+    if (!/^\d{10}$/.test(mobile)) { showErr("10 digit ka mobile number daalo."); return; }
+    if (!password) { showErr("Password daalo."); return; }
+
+    $("loginBtn").disabled = true;
+    const { data, error } = await sb.auth.signInWithPassword({ email: mobile + EMAIL_DOMAIN, password });
+    $("loginBtn").disabled = false;
+
+    if (error || !data.user) { showErr("Mobile number ya password galat hai."); return; }
+    $("password").value = "";
+    showCard(data.user);
+  }
+
+  async function logout(){
+    await sb.auth.signOut();
+    $("cardView").classList.add("hide");
+    $("loginView").classList.remove("hide");
+    $("startNote").textContent = "";
+  }
+
+  $("loginBtn").addEventListener("click", login);
+  $("password").addEventListener("keydown", (e) => { if (e.key === "Enter") login(); });
+  $("logoutBtn").addEventListener("click", logout);
+  $("startBtn").addEventListener("click", () => {
+    $("startNote").textContent = "Exam page abhi ban raha hai. Agle step me jodenge.";
+  });
+
+  // Already logged in? Go straight to the card.
+  sb.auth.getSession().then(({ data }) => { if (data.session) showCard(data.session.user); });
+</script>
+</body>
+</html>
