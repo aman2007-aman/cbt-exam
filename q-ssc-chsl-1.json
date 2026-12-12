@@ -1,0 +1,1205 @@
+{
+ "id": "ssc-chsl-1",
+ "questions": [
+  {
+   "s": 0,
+   "en": "Choose the correct synonym of 'Meticulous'.",
+   "hi": "'Meticulous' का सही समानार्थी चुनिए।",
+   "o": [
+    "Careless",
+    "Hasty",
+    "Careful",
+    "Vague"
+   ],
+   "a": 2
+  },
+  {
+   "s": 0,
+   "en": "Choose the correct antonym of 'Frugal'.",
+   "hi": "'Frugal' का सही विलोम चुनिए।",
+   "o": [
+    "Wasteful",
+    "Thrifty",
+    "Careful",
+    "Economical"
+   ],
+   "a": 0
+  },
+  {
+   "s": 0,
+   "en": "Select the correctly spelled word.",
+   "hi": "सही वर्तनी वाला शब्द चुनिए।",
+   "o": [
+    "Accomodate",
+    "Acommodate",
+    "Accommodate",
+    "Acomodate"
+   ],
+   "a": 2
+  },
+  {
+   "s": 0,
+   "en": "Fill in the blank: She is senior ___ me by two years.",
+   "hi": "रिक्त स्थान भरिए: She is senior ___ me by two years.",
+   "o": [
+    "than",
+    "from",
+    "to",
+    "of"
+   ],
+   "a": 2
+  },
+  {
+   "s": 0,
+   "en": "Choose the one word substitution for 'A person who loves books'.",
+   "hi": "'A person who loves books' के लिए एक शब्द चुनिए।",
+   "o": [
+    "Philanthropist",
+    "Misanthrope",
+    "Optimist",
+    "Bibliophile"
+   ],
+   "a": 3
+  },
+  {
+   "s": 0,
+   "en": "Identify the part with an error: 'The furniture in the room are very old.'",
+   "hi": "त्रुटि वाला भाग पहचानिए: 'The furniture in the room are very old.'",
+   "o": [
+    "The furniture",
+    "are very old",
+    "in the room",
+    "No error"
+   ],
+   "a": 1
+  },
+  {
+   "s": 0,
+   "en": "Choose the meaning of the idiom 'To beat around the bush'.",
+   "hi": "मुहावरे 'To beat around the bush' का अर्थ चुनिए।",
+   "o": [
+    "To avoid the main topic",
+    "To go hunting",
+    "To clean a garden",
+    "To speak loudly"
+   ],
+   "a": 0
+  },
+  {
+   "s": 0,
+   "en": "Fill in the blank: I look forward to ___ you soon.",
+   "hi": "रिक्त स्थान भरिए: I look forward to ___ you soon.",
+   "o": [
+    "see",
+    "seeing",
+    "saw",
+    "seen"
+   ],
+   "a": 1
+  },
+  {
+   "s": 0,
+   "en": "Choose the correct synonym of 'Obsolete'.",
+   "hi": "'Obsolete' का सही समानार्थी चुनिए।",
+   "o": [
+    "Modern",
+    "Useful",
+    "Fresh",
+    "Outdated"
+   ],
+   "a": 3
+  },
+  {
+   "s": 0,
+   "en": "Choose the correct antonym of 'Expand'.",
+   "hi": "'Expand' का सही विलोम चुनिए।",
+   "o": [
+    "Increase",
+    "Spread",
+    "Contract",
+    "Grow"
+   ],
+   "a": 2
+  },
+  {
+   "s": 0,
+   "en": "Select the correct indirect speech: He said, \"I am tired.\"",
+   "hi": "सही indirect speech चुनिए: He said, \"I am tired.\"",
+   "o": [
+    "He said that he was tired.",
+    "He said that I am tired.",
+    "He said that he is tired.",
+    "He says that he was tired."
+   ],
+   "a": 0
+  },
+  {
+   "s": 0,
+   "en": "Select the correct active voice of 'The thief was caught by the police.'",
+   "hi": "'The thief was caught by the police.' का सही active voice चुनिए।",
+   "o": [
+    "The police catches the thief.",
+    "The police had caught the thief.",
+    "The police caught the thief.",
+    "The police were catching the thief."
+   ],
+   "a": 2
+  },
+  {
+   "s": 0,
+   "en": "Select the correctly spelled word.",
+   "hi": "सही वर्तनी वाला शब्द चुनिए।",
+   "o": [
+    "Occurence",
+    "Ocurrence",
+    "Occurance",
+    "Occurrence"
+   ],
+   "a": 3
+  },
+  {
+   "s": 0,
+   "en": "Fill in the blank: He insisted ___ paying the bill.",
+   "hi": "रिक्त स्थान भरिए: He insisted ___ paying the bill.",
+   "o": [
+    "at",
+    "to",
+    "for",
+    "on"
+   ],
+   "a": 3
+  },
+  {
+   "s": 0,
+   "en": "Choose the one word substitution for 'Government by the people'.",
+   "hi": "'Government by the people' के लिए एक शब्द चुनिए।",
+   "o": [
+    "Autocracy",
+    "Democracy",
+    "Monarchy",
+    "Aristocracy"
+   ],
+   "a": 1
+  },
+  {
+   "s": 0,
+   "en": "Identify the part with an error: 'Neither of the two boys were present.'",
+   "hi": "त्रुटि वाला भाग पहचानिए: 'Neither of the two boys were present.'",
+   "o": [
+    "were present",
+    "Neither of",
+    "the two boys",
+    "No error"
+   ],
+   "a": 0
+  },
+  {
+   "s": 0,
+   "en": "Choose the meaning of the idiom 'Once in a blue moon'.",
+   "hi": "मुहावरे 'Once in a blue moon' का अर्थ चुनिए।",
+   "o": [
+    "Every night",
+    "Very often",
+    "Very rarely",
+    "Suddenly"
+   ],
+   "a": 2
+  },
+  {
+   "s": 0,
+   "en": "Choose the correct synonym of 'Humble'.",
+   "hi": "'Humble' का सही समानार्थी चुनिए।",
+   "o": [
+    "Modest",
+    "Proud",
+    "Arrogant",
+    "Wealthy"
+   ],
+   "a": 0
+  },
+  {
+   "s": 0,
+   "en": "Choose the correct antonym of 'Brave'.",
+   "hi": "'Brave' का सही विलोम चुनिए।",
+   "o": [
+    "Bold",
+    "Cowardly",
+    "Fearless",
+    "Daring"
+   ],
+   "a": 1
+  },
+  {
+   "s": 0,
+   "en": "Fill in the blank: The teacher, along with his students, ___ gone on a trip.",
+   "hi": "रिक्त स्थान भरिए: The teacher, along with his students, ___ gone on a trip.",
+   "o": [
+    "have",
+    "are",
+    "were",
+    "has"
+   ],
+   "a": 3
+  },
+  {
+   "s": 0,
+   "en": "Select the grammatically correct sentence.",
+   "hi": "व्याकरण की दृष्टि से सही वाक्य चुनिए।",
+   "o": [
+    "He is taller than his brother.",
+    "He is more taller than his brother.",
+    "He is tallest than his brother.",
+    "He is most taller than his brother."
+   ],
+   "a": 0
+  },
+  {
+   "s": 0,
+   "en": "Fill in the blank: She has been working here ___ five years.",
+   "hi": "रिक्त स्थान भरिए: She has been working here ___ five years.",
+   "o": [
+    "since",
+    "for",
+    "from",
+    "during"
+   ],
+   "a": 1
+  },
+  {
+   "s": 0,
+   "en": "Select the correctly punctuated sentence.",
+   "hi": "सही विरामचिह्न वाला वाक्य चुनिए।",
+   "o": [
+    "Its a lovely day.",
+    "Its' a lovely day.",
+    "It's a, lovely day.",
+    "It's a lovely day."
+   ],
+   "a": 3
+  },
+  {
+   "s": 0,
+   "en": "Choose the correct synonym of 'Zenith'.",
+   "hi": "'Zenith' का सही समानार्थी चुनिए।",
+   "o": [
+    "Base",
+    "Middle",
+    "Peak",
+    "Edge"
+   ],
+   "a": 2
+  },
+  {
+   "s": 0,
+   "en": "Choose the meaning of the phrasal verb 'give up'.",
+   "hi": "Phrasal verb 'give up' का अर्थ चुनिए।",
+   "o": [
+    "Donate money",
+    "Stop trying; surrender",
+    "Raise the voice",
+    "Climb up"
+   ],
+   "a": 1
+  },
+  {
+   "s": 1,
+   "en": "Find the next number: 3, 6, 12, 24, ?",
+   "hi": "अगली संख्या ज्ञात कीजिए: 3, 6, 12, 24, ?",
+   "o": [
+    "36",
+    "42",
+    "30",
+    "48"
+   ],
+   "a": 3
+  },
+  {
+   "s": 1,
+   "en": "Choose the odd one out: Rose, Lily, Jasmine, Mango.",
+   "hi": "विषम चुनिए: Rose, Lily, Jasmine, Mango.",
+   "o": [
+    "Rose",
+    "Lily",
+    "Jasmine",
+    "Mango"
+   ],
+   "a": 3
+  },
+  {
+   "s": 1,
+   "en": "Teacher is related to School in the same way as Doctor is related to?",
+   "hi": "Teacher का School से वही संबंध है जो Doctor का किससे है?",
+   "o": [
+    "Hospital",
+    "Medicine",
+    "Patient",
+    "Stethoscope"
+   ],
+   "a": 0
+  },
+  {
+   "s": 1,
+   "en": "If MANGO is coded as NBOHP, how is APPLE coded in that code?",
+   "hi": "यदि कोड में MANGO को NBOHP लिखा जाता है, तो उसी कोड में APPLE कैसे लिखा जाएगा?",
+   "o": [
+    "BQQMF",
+    "BPQMF",
+    "BQQLF",
+    "ZOOKD"
+   ],
+   "a": 0
+  },
+  {
+   "s": 1,
+   "en": "Find the next number: 7, 14, 28, 56, ?",
+   "hi": "अगली संख्या ज्ञात कीजिए: 7, 14, 28, 56, ?",
+   "o": [
+    "98",
+    "84",
+    "112",
+    "120"
+   ],
+   "a": 2
+  },
+  {
+   "s": 1,
+   "en": "A man walks 10 m north, then turns right and walks 10 m, then turns right again and walks 10 m. In which direction is he now facing?",
+   "hi": "एक आदमी 10 मीटर उत्तर चलता है, फिर दाएं मुड़कर 10 मीटर चलता है, फिर दोबारा दाएं मुड़कर 10 मीटर चलता है। अब उसका मुख किस दिशा में है?",
+   "o": [
+    "North",
+    "South",
+    "East",
+    "West"
+   ],
+   "a": 1
+  },
+  {
+   "s": 1,
+   "en": "Pointing to a man, a woman said, \"He is the son of my mother's only brother.\" How is the man related to the woman?",
+   "hi": "एक आदमी की ओर इशारा करके एक महिला ने कहा, \"वह मेरी माता के इकलौते भाई का पुत्र है।\" वह आदमी महिला का क्या लगता है?",
+   "o": [
+    "Brother",
+    "Uncle",
+    "Nephew",
+    "Cousin"
+   ],
+   "a": 3
+  },
+  {
+   "s": 1,
+   "en": "Find the next letter: B, D, F, H, ?",
+   "hi": "अगला अक्षर ज्ञात कीजिए: B, D, F, H, ?",
+   "o": [
+    "I",
+    "K",
+    "L",
+    "J"
+   ],
+   "a": 3
+  },
+  {
+   "s": 1,
+   "en": "Find the missing number: 1 : 1 :: 2 : 8 :: 3 : ?",
+   "hi": "लुप्त संख्या ज्ञात कीजिए: 1 : 1 :: 2 : 8 :: 3 : ?",
+   "o": [
+    "9",
+    "27",
+    "18",
+    "24"
+   ],
+   "a": 1
+  },
+  {
+   "s": 1,
+   "en": "Choose the odd one out: 16, 25, 36, 48.",
+   "hi": "विषम चुनिए: 16, 25, 36, 48.",
+   "o": [
+    "48",
+    "16",
+    "25",
+    "36"
+   ],
+   "a": 0
+  },
+  {
+   "s": 1,
+   "en": "If A=1, B=2, C=3 and so on, what is the sum of the values of the letters in 'BAD'?",
+   "hi": "यदि A=1, B=2, C=3 आदि हो, तो 'BAD' के अक्षरों के मानों का योग क्या होगा?",
+   "o": [
+    "6",
+    "8",
+    "7",
+    "9"
+   ],
+   "a": 2
+  },
+  {
+   "s": 1,
+   "en": "What is the angle between the hour hand and the minute hand of a clock at 3:00?",
+   "hi": "3:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच कितना कोण होता है?",
+   "o": [
+    "90°",
+    "60°",
+    "120°",
+    "180°"
+   ],
+   "a": 0
+  },
+  {
+   "s": 1,
+   "en": "In a row of 30 students, Ravi is 12th from the left end. What is his position from the right end?",
+   "hi": "30 विद्यार्थियों की एक पंक्ति में रवि बाएं सिरे से 12वां है। दाएं सिरे से उसका स्थान क्या है?",
+   "o": [
+    "18th",
+    "20th",
+    "19th",
+    "17th"
+   ],
+   "a": 2
+  },
+  {
+   "s": 1,
+   "en": "Find the next number: 1, 2, 6, 24, ?",
+   "hi": "अगली संख्या ज्ञात कीजिए: 1, 2, 6, 24, ?",
+   "o": [
+    "96",
+    "100",
+    "48",
+    "120"
+   ],
+   "a": 3
+  },
+  {
+   "s": 1,
+   "en": "Statements: All pens are books. All books are tables.\nConclusion: All pens are tables.",
+   "hi": "कथन: सभी पेन किताबें हैं। सभी किताबें मेज़ें हैं।\nनिष्कर्ष: सभी पेन मेज़ें हैं।",
+   "o": [
+    "The conclusion does not follow",
+    "Only some pens are tables",
+    "The conclusion follows",
+    "Data is inadequate"
+   ],
+   "a": 2
+  },
+  {
+   "s": 1,
+   "en": "In a code, ROSE is written as TQUG. How is LILY written in that code?",
+   "hi": "एक कोड में ROSE को TQUG लिखा जाता है। उसी कोड में LILY कैसे लिखा जाएगा?",
+   "o": [
+    "NKNA",
+    "NKMA",
+    "MJMZ",
+    "NKNB"
+   ],
+   "a": 0
+  },
+  {
+   "s": 1,
+   "en": "Choose the odd one out: Square, Rectangle, Triangle, Cube.",
+   "hi": "विषम चुनिए: Square, Rectangle, Triangle, Cube.",
+   "o": [
+    "Cube",
+    "Square",
+    "Rectangle",
+    "Triangle"
+   ],
+   "a": 0
+  },
+  {
+   "s": 1,
+   "en": "Find the next number: 20, 18, 15, 11, ?",
+   "hi": "अगली संख्या ज्ञात कीजिए: 20, 18, 15, 11, ?",
+   "o": [
+    "5",
+    "7",
+    "6",
+    "8"
+   ],
+   "a": 2
+  },
+  {
+   "s": 1,
+   "en": "Bird is related to Fly in the same way as Fish is related to?",
+   "hi": "Bird का Fly से वही संबंध है जो Fish का किससे है?",
+   "o": [
+    "Walk",
+    "Swim",
+    "Crawl",
+    "Run"
+   ],
+   "a": 1
+  },
+  {
+   "s": 1,
+   "en": "If today is Monday, what day will it be after 10 days?",
+   "hi": "यदि आज सोमवार है, तो 10 दिन बाद कौन-सा दिन होगा?",
+   "o": [
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Tuesday"
+   ],
+   "a": 1
+  },
+  {
+   "s": 1,
+   "en": "If '+' means '×' and '×' means '+', find the value of 4 + 3 × 2.",
+   "hi": "यदि '+' का अर्थ '×' और '×' का अर्थ '+' है, तो 4 + 3 × 2 का मान ज्ञात कीजिए।",
+   "o": [
+    "10",
+    "14",
+    "20",
+    "24"
+   ],
+   "a": 1
+  },
+  {
+   "s": 1,
+   "en": "Find the next number: 5, 11, 23, 47, ?",
+   "hi": "अगली संख्या ज्ञात कीजिए: 5, 11, 23, 47, ?",
+   "o": [
+    "90",
+    "96",
+    "95",
+    "100"
+   ],
+   "a": 2
+  },
+  {
+   "s": 1,
+   "en": "P is 5 km west of Q. R is 5 km south of Q. In which direction is R from P?",
+   "hi": "P, Q से 5 किमी पश्चिम में है। R, Q से 5 किमी दक्षिण में है। P से R किस दिशा में है?",
+   "o": [
+    "South-West",
+    "North-East",
+    "North-West",
+    "South-East"
+   ],
+   "a": 3
+  },
+  {
+   "s": 1,
+   "en": "Find the next term: AZ, BY, CX, DW, ?",
+   "hi": "अगला पद ज्ञात कीजिए: AZ, BY, CX, DW, ?",
+   "o": [
+    "EU",
+    "FV",
+    "EV",
+    "EW"
+   ],
+   "a": 2
+  },
+  {
+   "s": 1,
+   "en": "Choose the odd one out: 17, 19, 23, 27.",
+   "hi": "विषम चुनिए: 17, 19, 23, 27.",
+   "o": [
+    "17",
+    "27",
+    "19",
+    "23"
+   ],
+   "a": 1
+  },
+  {
+   "s": 2,
+   "en": "What is 35% of 240?",
+   "hi": "240 का 35% कितना होगा?",
+   "o": [
+    "84",
+    "80",
+    "82",
+    "90"
+   ],
+   "a": 0
+  },
+  {
+   "s": 2,
+   "en": "₹720 is divided between A and B in the ratio 5:3. Find A's share.",
+   "hi": "₹720 को A और B में 5:3 के अनुपात में बांटा जाता है। A का हिस्सा ज्ञात कीजिए।",
+   "o": [
+    "₹400",
+    "₹432",
+    "₹450",
+    "₹480"
+   ],
+   "a": 2
+  },
+  {
+   "s": 2,
+   "en": "The average of five numbers is 24. If four of them are 20, 22, 25 and 28, find the fifth number.",
+   "hi": "पांच संख्याओं का औसत 24 है। यदि उनमें से चार संख्याएं 20, 22, 25 और 28 हैं, तो पांचवीं संख्या ज्ञात कीजिए।",
+   "o": [
+    "24",
+    "26",
+    "30",
+    "25"
+   ],
+   "a": 3
+  },
+  {
+   "s": 2,
+   "en": "Convert the speed 54 km/h into m/s.",
+   "hi": "54 किमी/घंटा की गति को मीटर/सेकंड में बदलिए।",
+   "o": [
+    "12 m/s",
+    "18 m/s",
+    "15 m/s",
+    "20 m/s"
+   ],
+   "a": 2
+  },
+  {
+   "s": 2,
+   "en": "Find the simple interest on ₹4000 at 6% per annum for 2 years.",
+   "hi": "₹4000 पर 6% वार्षिक दर से 2 वर्ष का साधारण ब्याज ज्ञात कीजिए।",
+   "o": [
+    "₹480",
+    "₹420",
+    "₹460",
+    "₹500"
+   ],
+   "a": 0
+  },
+  {
+   "s": 2,
+   "en": "Find the area of a triangle with base 12 cm and height 9 cm.",
+   "hi": "आधार 12 सेमी और ऊंचाई 9 सेमी वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।",
+   "o": [
+    "108 cm²",
+    "63 cm²",
+    "54 cm²",
+    "45 cm²"
+   ],
+   "a": 2
+  },
+  {
+   "s": 2,
+   "en": "A can complete a work in 12 days and B in 4 days. In how many days will they complete it together?",
+   "hi": "A एक काम को 12 दिन में और B 4 दिन में पूरा कर सकता है। दोनों मिलकर उसे कितने दिन में पूरा करेंगे?",
+   "o": [
+    "4 days",
+    "3 days",
+    "6 days",
+    "8 days"
+   ],
+   "a": 1
+  },
+  {
+   "s": 2,
+   "en": "An article bought for ₹800 is sold for ₹920. Find the profit percentage.",
+   "hi": "₹800 में खरीदी गई वस्तु ₹920 में बेची जाती है। लाभ प्रतिशत ज्ञात कीजिए।",
+   "o": [
+    "12%",
+    "15%",
+    "14%",
+    "18%"
+   ],
+   "a": 1
+  },
+  {
+   "s": 2,
+   "en": "The marked price of an item is ₹1500. After a discount of 20%, what is the selling price?",
+   "hi": "एक वस्तु का अंकित मूल्य ₹1500 है। 20% की छूट के बाद विक्रय मूल्य क्या होगा?",
+   "o": [
+    "₹1250",
+    "₹1200",
+    "₹1300",
+    "₹1100"
+   ],
+   "a": 1
+  },
+  {
+   "s": 2,
+   "en": "Simplify: 15 + 6 × 4 ÷ 2",
+   "hi": "सरल कीजिए: 15 + 6 × 4 ÷ 2",
+   "o": [
+    "42",
+    "30",
+    "24",
+    "27"
+   ],
+   "a": 3
+  },
+  {
+   "s": 2,
+   "en": "Find the LCM of 12 and 18.",
+   "hi": "12 और 18 का LCM ज्ञात कीजिए।",
+   "o": [
+    "24",
+    "72",
+    "54",
+    "36"
+   ],
+   "a": 3
+  },
+  {
+   "s": 2,
+   "en": "Find the HCF of 36 and 48.",
+   "hi": "36 और 48 का HCF ज्ञात कीजिए।",
+   "o": [
+    "12",
+    "6",
+    "8",
+    "24"
+   ],
+   "a": 0
+  },
+  {
+   "s": 2,
+   "en": "Find the square root of 196.",
+   "hi": "196 का वर्गमूल ज्ञात कीजिए।",
+   "o": [
+    "12",
+    "16",
+    "14",
+    "13"
+   ],
+   "a": 2
+  },
+  {
+   "s": 2,
+   "en": "The area of a square is 81 cm². Find its perimeter.",
+   "hi": "एक वर्ग का क्षेत्रफल 81 वर्ग सेमी है। उसका परिमाप ज्ञात कीजिए।",
+   "o": [
+    "18 cm",
+    "27 cm",
+    "36 cm",
+    "40 cm"
+   ],
+   "a": 2
+  },
+  {
+   "s": 2,
+   "en": "The price of an item is increased by 25% and then decreased by 20%. What is the net change?",
+   "hi": "एक वस्तु का मूल्य 25% बढ़ाया जाता है और फिर 20% घटाया जाता है। कुल परिवर्तन क्या होगा?",
+   "o": [
+    "5% increase",
+    "No change",
+    "5% decrease",
+    "10% increase"
+   ],
+   "a": 1
+  },
+  {
+   "s": 2,
+   "en": "A 200 m long train running at 72 km/h passes a pole. How much time does it take?",
+   "hi": "72 किमी/घंटा की गति से चल रही 200 मीटर लंबी ट्रेन एक खंभे को कितने समय में पार करेगी?",
+   "o": [
+    "8 seconds",
+    "12 seconds",
+    "15 seconds",
+    "10 seconds"
+   ],
+   "a": 3
+  },
+  {
+   "s": 2,
+   "en": "If 3x − 7 = 20, find the value of x.",
+   "hi": "यदि 3x − 7 = 20, तो x का मान ज्ञात कीजिए।",
+   "o": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "a": 2
+  },
+  {
+   "s": 2,
+   "en": "A father is 3 times as old as his son. The sum of their ages is 48 years. Find the son's age.",
+   "hi": "एक पिता की आयु उसके पुत्र की आयु की 3 गुना है। उनकी आयु का योग 48 वर्ष है। पुत्र की आयु ज्ञात कीजिए।",
+   "o": [
+    "12 years",
+    "10 years",
+    "14 years",
+    "16 years"
+   ],
+   "a": 0
+  },
+  {
+   "s": 2,
+   "en": "Find the compound interest on ₹5000 at 10% per annum for 2 years.",
+   "hi": "₹5000 पर 10% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज ज्ञात कीजिए।",
+   "o": [
+    "₹1000",
+    "₹1100",
+    "₹1250",
+    "₹1050"
+   ],
+   "a": 3
+  },
+  {
+   "s": 2,
+   "en": "A person travels 30 km at 10 km/h and returns at 15 km/h. Find the average speed for the whole journey.",
+   "hi": "एक व्यक्ति 10 किमी/घंटा की गति से 30 किमी जाता है और 15 किमी/घंटा की गति से लौटता है। पूरी यात्रा की औसत गति ज्ञात कीजिए।",
+   "o": [
+    "12.5 km/h",
+    "12 km/h",
+    "13 km/h",
+    "11 km/h"
+   ],
+   "a": 1
+  },
+  {
+   "s": 2,
+   "en": "Find the sum of the first 10 natural numbers.",
+   "hi": "पहली 10 प्राकृतिक संख्याओं का योग ज्ञात कीजिए।",
+   "o": [
+    "45",
+    "55",
+    "50",
+    "60"
+   ],
+   "a": 1
+  },
+  {
+   "s": 2,
+   "en": "A number is increased by 20% and becomes 180. Find the original number.",
+   "hi": "एक संख्या में 20% की वृद्धि करने पर वह 180 हो जाती है। मूल संख्या ज्ञात कीजिए।",
+   "o": [
+    "150",
+    "144",
+    "160",
+    "140"
+   ],
+   "a": 0
+  },
+  {
+   "s": 2,
+   "en": "Find the sum of all interior angles of a hexagon.",
+   "hi": "षट्भुज के सभी आंतरिक कोणों का योग ज्ञात कीजिए।",
+   "o": [
+    "540°",
+    "900°",
+    "360°",
+    "720°"
+   ],
+   "a": 3
+  },
+  {
+   "s": 2,
+   "en": "One pipe can fill a tank in 20 minutes and another in 30 minutes. How long will both take together?",
+   "hi": "एक पाइप टंकी को 20 मिनट में और दूसरा 30 मिनट में भर सकता है। दोनों मिलकर कितने समय में भरेंगे?",
+   "o": [
+    "12 minutes",
+    "10 minutes",
+    "15 minutes",
+    "25 minutes"
+   ],
+   "a": 0
+  },
+  {
+   "s": 2,
+   "en": "Find the area of a circle of radius 7 cm. (Take π = 22/7)",
+   "hi": "7 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात कीजिए। (π = 22/7 लें)",
+   "o": [
+    "44 cm²",
+    "49 cm²",
+    "154 cm²",
+    "308 cm²"
+   ],
+   "a": 2
+  },
+  {
+   "s": 3,
+   "en": "What is the capital city of Australia?",
+   "hi": "ऑस्ट्रेलिया की राजधानी कौन-सी है?",
+   "o": [
+    "Canberra",
+    "Sydney",
+    "Melbourne",
+    "Perth"
+   ],
+   "a": 0
+  },
+  {
+   "s": 3,
+   "en": "Who proposed the three laws of motion?",
+   "hi": "गति के तीन नियम किसने प्रतिपादित किए?",
+   "o": [
+    "Isaac Newton",
+    "Galileo Galilei",
+    "Albert Einstein",
+    "Johannes Kepler"
+   ],
+   "a": 0
+  },
+  {
+   "s": 3,
+   "en": "Which is the largest ocean in the world?",
+   "hi": "विश्व का सबसे बड़ा महासागर कौन-सा है?",
+   "o": [
+    "Atlantic Ocean",
+    "Indian Ocean",
+    "Pacific Ocean",
+    "Arctic Ocean"
+   ],
+   "a": 2
+  },
+  {
+   "s": 3,
+   "en": "Which Article of the Indian Constitution abolishes untouchability?",
+   "hi": "भारतीय संविधान का कौन-सा अनुच्छेद अस्पृश्यता का अंत करता है?",
+   "o": [
+    "Article 14",
+    "Article 15",
+    "Article 17",
+    "Article 21"
+   ],
+   "a": 2
+  },
+  {
+   "s": 3,
+   "en": "Which planet is known as the Red Planet?",
+   "hi": "किस ग्रह को लाल ग्रह कहा जाता है?",
+   "o": [
+    "Venus",
+    "Jupiter",
+    "Mars",
+    "Mercury"
+   ],
+   "a": 2
+  },
+  {
+   "s": 3,
+   "en": "Who was the first President of India?",
+   "hi": "भारत के प्रथम राष्ट्रपति कौन थे?",
+   "o": [
+    "Dr. S. Radhakrishnan",
+    "Dr. Zakir Husain",
+    "Jawaharlal Nehru",
+    "Dr. Rajendra Prasad"
+   ],
+   "a": 3
+  },
+  {
+   "s": 3,
+   "en": "The Gateway of India is located in which city?",
+   "hi": "गेटवे ऑफ इंडिया किस शहर में स्थित है?",
+   "o": [
+    "Mumbai",
+    "Delhi",
+    "Kolkata",
+    "Chennai"
+   ],
+   "a": 0
+  },
+  {
+   "s": 3,
+   "en": "What is the SI unit of force?",
+   "hi": "बल का SI मात्रक क्या है?",
+   "o": [
+    "Joule",
+    "Newton",
+    "Pascal",
+    "Watt"
+   ],
+   "a": 1
+  },
+  {
+   "s": 3,
+   "en": "Which Indian city is known as the 'Pink City'?",
+   "hi": "किस भारतीय शहर को 'गुलाबी नगरी' (Pink City) कहा जाता है?",
+   "o": [
+    "Jodhpur",
+    "Udaipur",
+    "Agra",
+    "Jaipur"
+   ],
+   "a": 3
+  },
+  {
+   "s": 3,
+   "en": "The Hirakud Dam is built on which river?",
+   "hi": "हीराकुड बांध किस नदी पर बना है?",
+   "o": [
+    "Godavari",
+    "Mahanadi",
+    "Krishna",
+    "Narmada"
+   ],
+   "a": 1
+  },
+  {
+   "s": 3,
+   "en": "Deficiency of which vitamin causes scurvy?",
+   "hi": "किस विटामिन की कमी से स्कर्वी रोग होता है?",
+   "o": [
+    "Vitamin A",
+    "Vitamin D",
+    "Vitamin K",
+    "Vitamin C"
+   ],
+   "a": 3
+  },
+  {
+   "s": 3,
+   "en": "Who wrote the book 'The Discovery of India'?",
+   "hi": "'The Discovery of India' पुस्तक किसने लिखी?",
+   "o": [
+    "Jawaharlal Nehru",
+    "Mahatma Gandhi",
+    "Rabindranath Tagore",
+    "S. Radhakrishnan"
+   ],
+   "a": 0
+  },
+  {
+   "s": 3,
+   "en": "In which year was the Quit India Movement launched?",
+   "hi": "भारत छोड़ो आंदोलन किस वर्ष शुरू हुआ था?",
+   "o": [
+    "1930",
+    "1942",
+    "1935",
+    "1946"
+   ],
+   "a": 1
+  },
+  {
+   "s": 3,
+   "en": "What is the chemical name of common salt?",
+   "hi": "साधारण नमक का रासायनिक नाम क्या है?",
+   "o": [
+    "Sodium carbonate",
+    "Calcium chloride",
+    "Sodium chloride",
+    "Potassium chloride"
+   ],
+   "a": 2
+  },
+  {
+   "s": 3,
+   "en": "The Dandi March of 1930, led by Mahatma Gandhi, was a protest against the tax on which item?",
+   "hi": "महात्मा गांधी के नेतृत्व में 1930 का दांडी मार्च किस वस्तु पर कर के विरोध में था?",
+   "o": [
+    "Tea",
+    "Salt",
+    "Cotton",
+    "Indigo"
+   ],
+   "a": 1
+  },
+  {
+   "s": 3,
+   "en": "Which gas is the most abundant in the Earth's atmosphere?",
+   "hi": "पृथ्वी के वायुमंडल में सबसे अधिक मात्रा में कौन-सी गैस पाई जाती है?",
+   "o": [
+    "Oxygen",
+    "Carbon dioxide",
+    "Nitrogen",
+    "Argon"
+   ],
+   "a": 2
+  },
+  {
+   "s": 3,
+   "en": "What is the national animal of India?",
+   "hi": "भारत का राष्ट्रीय पशु कौन-सा है?",
+   "o": [
+    "Tiger",
+    "Lion",
+    "Elephant",
+    "Leopard"
+   ],
+   "a": 0
+  },
+  {
+   "s": 3,
+   "en": "The Parliament of India consists of which of the following?",
+   "hi": "भारत की संसद में निम्न में से क्या शामिल है?",
+   "o": [
+    "Only Lok Sabha and Rajya Sabha",
+    "The President, Lok Sabha and Rajya Sabha",
+    "The President and Lok Sabha only",
+    "The Prime Minister and Lok Sabha"
+   ],
+   "a": 1
+  },
+  {
+   "s": 3,
+   "en": "Which is the hardest natural substance?",
+   "hi": "सबसे कठोर प्राकृतिक पदार्थ कौन-सा है?",
+   "o": [
+    "Graphite",
+    "Diamond",
+    "Quartz",
+    "Iron"
+   ],
+   "a": 1
+  },
+  {
+   "s": 3,
+   "en": "Who is known as the 'Iron Man of India'?",
+   "hi": "'भारत का लौह पुरुष' किसे कहा जाता है?",
+   "o": [
+    "Subhas Chandra Bose",
+    "Lal Bahadur Shastri",
+    "Bhagat Singh",
+    "Sardar Vallabhbhai Patel"
+   ],
+   "a": 3
+  },
+  {
+   "s": 3,
+   "en": "The scientific study of insects is called?",
+   "hi": "कीटों के वैज्ञानिक अध्ययन को क्या कहते हैं?",
+   "o": [
+    "Etymology",
+    "Ornithology",
+    "Herpetology",
+    "Entomology"
+   ],
+   "a": 3
+  },
+  {
+   "s": 3,
+   "en": "Which is the smallest bone in the human body?",
+   "hi": "मानव शरीर की सबसे छोटी हड्डी कौन-सी है?",
+   "o": [
+    "Femur",
+    "Humerus",
+    "Stapes",
+    "Radius"
+   ],
+   "a": 2
+  },
+  {
+   "s": 3,
+   "en": "Wimbledon is associated with which sport?",
+   "hi": "विम्बलडन किस खेल से संबंधित है?",
+   "o": [
+    "Cricket",
+    "Golf",
+    "Tennis",
+    "Football"
+   ],
+   "a": 2
+  },
+  {
+   "s": 3,
+   "en": "NITI Aayog replaced which earlier body of India?",
+   "hi": "NITI आयोग ने भारत की किस पूर्ववर्ती संस्था का स्थान लिया?",
+   "o": [
+    "Finance Commission",
+    "Election Commission",
+    "Law Commission",
+    "Planning Commission"
+   ],
+   "a": 3
+  },
+  {
+   "s": 3,
+   "en": "The Taj Mahal is located on the banks of which river?",
+   "hi": "ताजमहल किस नदी के किनारे स्थित है?",
+   "o": [
+    "Yamuna",
+    "Ganga",
+    "Chambal",
+    "Gomti"
+   ],
+   "a": 0
+  }
+ ]
+}
