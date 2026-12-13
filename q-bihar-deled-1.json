@@ -1,0 +1,1445 @@
+{
+ "exam": "bihar-deled-1",
+ "questions": [
+  {
+   "s": 0,
+   "en": "'विद्यालय' शब्द का सही संधि-विच्छेद क्या है?",
+   "hi": "'विद्यालय' शब्द का सही संधि-विच्छेद क्या है?",
+   "o": [
+    "विद्या + लय",
+    "विद + यालय",
+    "विद्य + आलय",
+    "विद्या + आलय"
+   ],
+   "a": 3
+  },
+  {
+   "s": 0,
+   "en": "'यथाशक्ति' शब्द में कौन-सा समास है?",
+   "hi": "'यथाशक्ति' शब्द में कौन-सा समास है?",
+   "o": [
+    "द्वंद्व",
+    "तत्पुरुष",
+    "कर्मधारय",
+    "अव्ययीभाव"
+   ],
+   "a": 3
+  },
+  {
+   "s": 0,
+   "en": "'माता-पिता' शब्द में कौन-सा समास है?",
+   "hi": "'माता-पिता' शब्द में कौन-सा समास है?",
+   "o": [
+    "अव्ययीभाव",
+    "द्वंद्व",
+    "बहुव्रीहि",
+    "द्विगु"
+   ],
+   "a": 1
+  },
+  {
+   "s": 0,
+   "en": "'अंधकार' का विलोम शब्द कौन-सा है?",
+   "hi": "'अंधकार' का विलोम शब्द कौन-सा है?",
+   "o": [
+    "रात्रि",
+    "तम",
+    "प्रकाश",
+    "छाया"
+   ],
+   "a": 2
+  },
+  {
+   "s": 0,
+   "en": "इनमें से कौन-सा शब्द 'सूर्य' का पर्यायवाची नहीं है?",
+   "hi": "इनमें से कौन-सा शब्द 'सूर्य' का पर्यायवाची नहीं है?",
+   "o": [
+    "शशि",
+    "भास्कर",
+    "रवि",
+    "दिनकर"
+   ],
+   "a": 0
+  },
+  {
+   "s": 0,
+   "en": "मुहावरे 'आँखों का तारा' का अर्थ है —",
+   "hi": "मुहावरे 'आँखों का तारा' का अर्थ है —",
+   "o": [
+    "बहुत दूर रहने वाला",
+    "अंधा व्यक्ति",
+    "बहुत चमकदार",
+    "बहुत प्यारा"
+   ],
+   "a": 3
+  },
+  {
+   "s": 0,
+   "en": "मुहावरे 'नौ दो ग्यारह होना' का अर्थ है —",
+   "hi": "मुहावरे 'नौ दो ग्यारह होना' का अर्थ है —",
+   "o": [
+    "बहुत प्रसन्न होना",
+    "धन कमाना",
+    "भाग जाना",
+    "गणित में कुशल होना"
+   ],
+   "a": 2
+  },
+  {
+   "s": 0,
+   "en": "'ऊँट के मुँह में जीरा' लोकोक्ति का अर्थ है —",
+   "hi": "'ऊँट के मुँह में जीरा' लोकोक्ति का अर्थ है —",
+   "o": [
+    "अनुचित स्थान पर बैठना",
+    "आवश्यकता से बहुत कम वस्तु मिलना",
+    "बहुत अधिक वस्तु मिलना",
+    "कठिन कार्य करना"
+   ],
+   "a": 1
+  },
+  {
+   "s": 0,
+   "en": "'जो ईश्वर में विश्वास रखता हो' — इस वाक्यांश के लिए एक शब्द है —",
+   "hi": "'जो ईश्वर में विश्वास रखता हो' — इस वाक्यांश के लिए एक शब्द है —",
+   "o": [
+    "आस्तिक",
+    "अज्ञेयवादी",
+    "आगंतुक",
+    "नास्तिक"
+   ],
+   "a": 0
+  },
+  {
+   "s": 0,
+   "en": "'जिसका कोई शत्रु न हो' — इस वाक्यांश के लिए एक शब्द है —",
+   "hi": "'जिसका कोई शत्रु न हो' — इस वाक्यांश के लिए एक शब्द है —",
+   "o": [
+    "अजेय",
+    "निःशत्रु",
+    "अजातशत्रु",
+    "शत्रुघ्न"
+   ],
+   "a": 2
+  },
+  {
+   "s": 0,
+   "en": "निम्नलिखित में शुद्ध वर्तनी वाला शब्द कौन-सा है?",
+   "hi": "निम्नलिखित में शुद्ध वर्तनी वाला शब्द कौन-सा है?",
+   "o": [
+    "प्रीक्षा",
+    "परीक्षा",
+    "परिक्षा",
+    "परीछा"
+   ],
+   "a": 1
+  },
+  {
+   "s": 0,
+   "en": "'लेखक' का स्त्रीलिंग रूप है —",
+   "hi": "'लेखक' का स्त्रीलिंग रूप है —",
+   "o": [
+    "लेखिका",
+    "लेखिनी",
+    "लेखकी",
+    "लेखका"
+   ],
+   "a": 0
+  },
+  {
+   "s": 0,
+   "en": "'पुस्तक' का बहुवचन रूप है —",
+   "hi": "'पुस्तक' का बहुवचन रूप है —",
+   "o": [
+    "पुस्तकाएँ",
+    "पुस्तकियाँ",
+    "पुस्तकि",
+    "पुस्तकें"
+   ],
+   "a": 3
+  },
+  {
+   "s": 0,
+   "en": "'राम ने रावण को मारा' — इस वाक्य में 'रावण को' में कौन-सा कारक है?",
+   "hi": "'राम ने रावण को मारा' — इस वाक्य में 'रावण को' में कौन-सा कारक है?",
+   "o": [
+    "कर्म कारक",
+    "संप्रदान कारक",
+    "कर्ता कारक",
+    "करण कारक"
+   ],
+   "a": 0
+  },
+  {
+   "s": 0,
+   "en": "हास्य रस का स्थायी भाव कौन-सा है?",
+   "hi": "हास्य रस का स्थायी भाव कौन-सा है?",
+   "o": [
+    "रति",
+    "उत्साह",
+    "शोक",
+    "हास"
+   ],
+   "a": 3
+  },
+  {
+   "s": 0,
+   "en": "'मुख चंद्रमा के समान सुंदर है' — इस वाक्य में कौन-सा अलंकार है?",
+   "hi": "'मुख चंद्रमा के समान सुंदर है' — इस वाक्य में कौन-सा अलंकार है?",
+   "o": [
+    "रूपक",
+    "उपमा",
+    "अनुप्रास",
+    "यमक"
+   ],
+   "a": 1
+  },
+  {
+   "s": 0,
+   "en": "'अनुशासन' शब्द में उपसर्ग है —",
+   "hi": "'अनुशासन' शब्द में उपसर्ग है —",
+   "o": [
+    "शा",
+    "अनु",
+    "अनुश",
+    "अन"
+   ],
+   "a": 1
+  },
+  {
+   "s": 0,
+   "en": "'मानवता' शब्द में प्रत्यय है —",
+   "hi": "'मानवता' शब्द में प्रत्यय है —",
+   "o": [
+    "आ",
+    "वता",
+    "मान",
+    "ता"
+   ],
+   "a": 3
+  },
+  {
+   "s": 0,
+   "en": "'अग्नि' का तद्भव रूप है —",
+   "hi": "'अग्नि' का तद्भव रूप है —",
+   "o": [
+    "अनल",
+    "तेज",
+    "अग्गि",
+    "आग"
+   ],
+   "a": 3
+  },
+  {
+   "s": 0,
+   "en": "'गोदान' उपन्यास के रचयिता कौन हैं?",
+   "hi": "'गोदान' उपन्यास के रचयिता कौन हैं?",
+   "o": [
+    "महादेवी वर्मा",
+    "सूर्यकांत त्रिपाठी 'निराला'",
+    "प्रेमचंद",
+    "जयशंकर प्रसाद"
+   ],
+   "a": 2
+  },
+  {
+   "s": 0,
+   "en": "'कामायनी' महाकाव्य के रचयिता कौन हैं?",
+   "hi": "'कामायनी' महाकाव्य के रचयिता कौन हैं?",
+   "o": [
+    "सुमित्रानंदन पंत",
+    "जयशंकर प्रसाद",
+    "हरिवंश राय बच्चन",
+    "रामधारी सिंह 'दिनकर'"
+   ],
+   "a": 1
+  },
+  {
+   "s": 0,
+   "en": "हिंदी दिवस प्रतिवर्ष किस तिथि को मनाया जाता है?",
+   "hi": "हिंदी दिवस प्रतिवर्ष किस तिथि को मनाया जाता है?",
+   "o": [
+    "2 अक्टूबर",
+    "15 अगस्त",
+    "26 जनवरी",
+    "14 सितंबर"
+   ],
+   "a": 3
+  },
+  {
+   "s": 0,
+   "en": "निम्नलिखित में संयुक्त व्यंजन कौन-सा है?",
+   "hi": "निम्नलिखित में संयुक्त व्यंजन कौन-सा है?",
+   "o": [
+    "क्ष",
+    "स",
+    "ह",
+    "ल"
+   ],
+   "a": 0
+  },
+  {
+   "s": 0,
+   "en": "'वह खेल रहा है' — इस वाक्य में कौन-सा काल है?",
+   "hi": "'वह खेल रहा है' — इस वाक्य में कौन-सा काल है?",
+   "o": [
+    "भूतकाल",
+    "भविष्यत् काल",
+    "आज्ञार्थ",
+    "वर्तमान काल"
+   ],
+   "a": 3
+  },
+  {
+   "s": 0,
+   "en": "'उत्थान' का विलोम शब्द है —",
+   "hi": "'उत्थान' का विलोम शब्द है —",
+   "o": [
+    "उत्कर्ष",
+    "उन्नति",
+    "विकास",
+    "पतन"
+   ],
+   "a": 3
+  },
+  {
+   "s": 1,
+   "en": "The HCF of 96 and 404 is",
+   "hi": "96 और 404 का म.स. (HCF) है",
+   "o": [
+    "4",
+    "2",
+    "12",
+    "8"
+   ],
+   "a": 0
+  },
+  {
+   "s": 1,
+   "en": "The LCM of 12, 15 and 21 is",
+   "hi": "12, 15 और 21 का ल.स. (LCM) है",
+   "o": [
+    "420",
+    "840",
+    "210",
+    "315"
+   ],
+   "a": 0
+  },
+  {
+   "s": 1,
+   "en": "The product of the zeroes of the polynomial 2x² − 8x + 6 is",
+   "hi": "बहुपद 2x² − 8x + 6 के शून्यकों का गुणनफल है",
+   "o": [
+    "3",
+    "6",
+    "−3",
+    "4"
+   ],
+   "a": 0
+  },
+  {
+   "s": 1,
+   "en": "If x + y = 10 and x − y = 2, then the value of x is",
+   "hi": "यदि x + y = 10 तथा x − y = 2 हो, तो x का मान है",
+   "o": [
+    "6",
+    "8",
+    "12",
+    "4"
+   ],
+   "a": 0
+  },
+  {
+   "s": 1,
+   "en": "The discriminant of the quadratic equation 2x² − 4x + 3 = 0 is",
+   "hi": "द्विघात समीकरण 2x² − 4x + 3 = 0 का विविक्तकर है",
+   "o": [
+    "−40",
+    "−8",
+    "40",
+    "8"
+   ],
+   "a": 1
+  },
+  {
+   "s": 1,
+   "en": "The 10th term of the AP 2, 5, 8, 11, ... is",
+   "hi": "समांतर श्रेढ़ी 2, 5, 8, 11, ... का 10वाँ पद है",
+   "o": [
+    "29",
+    "30",
+    "32",
+    "27"
+   ],
+   "a": 0
+  },
+  {
+   "s": 1,
+   "en": "The sum of the first 20 natural numbers is",
+   "hi": "प्रथम 20 प्राकृत संख्याओं का योगफल है",
+   "o": [
+    "220",
+    "420",
+    "210",
+    "200"
+   ],
+   "a": 2
+  },
+  {
+   "s": 1,
+   "en": "In △ABC, DE ∥ BC with D on AB and E on AC. If AD = 2 cm, DB = 3 cm and AE = 4 cm, then EC =",
+   "hi": "△ABC में DE ∥ BC है, जहाँ D भुजा AB पर तथा E भुजा AC पर है। यदि AD = 2 सेमी, DB = 3 सेमी और AE = 4 सेमी हो, तो EC =",
+   "o": [
+    "8 cm",
+    "5 cm",
+    "6 cm",
+    "4 cm"
+   ],
+   "a": 2
+  },
+  {
+   "s": 1,
+   "en": "The distance between the points (0, 0) and (3, 4) is",
+   "hi": "बिंदुओं (0, 0) और (3, 4) के बीच की दूरी है",
+   "o": [
+    "5",
+    "12",
+    "4",
+    "7"
+   ],
+   "a": 0
+  },
+  {
+   "s": 1,
+   "en": "The mid-point of the line segment joining (2, 4) and (6, 8) is",
+   "hi": "(2, 4) और (6, 8) को मिलाने वाले रेखाखंड का मध्य-बिंदु है",
+   "o": [
+    "(4, 6)",
+    "(4, 4)",
+    "(3, 5)",
+    "(8, 12)"
+   ],
+   "a": 0
+  },
+  {
+   "s": 1,
+   "en": "The value of sin 60° × cos 30° is",
+   "hi": "sin 60° × cos 30° का मान है",
+   "o": [
+    "1/2",
+    "3/4",
+    "√3/2",
+    "1"
+   ],
+   "a": 1
+  },
+  {
+   "s": 1,
+   "en": "If sin θ = 3/5, then cos θ is (θ is acute)",
+   "hi": "यदि sin θ = 3/5 हो, तो cos θ का मान है (θ न्यून कोण है)",
+   "o": [
+    "4/5",
+    "3/4",
+    "5/4",
+    "5/3"
+   ],
+   "a": 0
+  },
+  {
+   "s": 1,
+   "en": "The length of the tangent drawn from a point 5 cm away from the centre of a circle of radius 3 cm is",
+   "hi": "3 सेमी त्रिज्या वाले वृत्त के केंद्र से 5 सेमी दूर स्थित बिंदु से खींची गई स्पर्श रेखा की लंबाई है",
+   "o": [
+    "√34 cm",
+    "4 cm",
+    "3 cm",
+    "5 cm"
+   ],
+   "a": 1
+  },
+  {
+   "s": 1,
+   "en": "The area of a circle of radius 7 cm is (π = 22/7)",
+   "hi": "7 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल है (π = 22/7)",
+   "o": [
+    "44 cm²",
+    "154 cm²",
+    "308 cm²",
+    "49 cm²"
+   ],
+   "a": 1
+  },
+  {
+   "s": 1,
+   "en": "The curved surface area of a cylinder with radius 7 cm and height 10 cm is (π = 22/7)",
+   "hi": "7 सेमी त्रिज्या और 10 सेमी ऊँचाई वाले बेलन का वक्र पृष्ठीय क्षेत्रफल है (π = 22/7)",
+   "o": [
+    "154 cm²",
+    "440 cm²",
+    "1540 cm²",
+    "220 cm²"
+   ],
+   "a": 1
+  },
+  {
+   "s": 1,
+   "en": "The mean of 2, 4, 6, 8 and 10 is",
+   "hi": "2, 4, 6, 8 और 10 का माध्य है",
+   "o": [
+    "5",
+    "30",
+    "6",
+    "8"
+   ],
+   "a": 2
+  },
+  {
+   "s": 1,
+   "en": "A die is thrown once. The probability of getting a prime number is",
+   "hi": "एक पासा एक बार फेंका जाता है। अभाज्य संख्या आने की प्रायिकता है",
+   "o": [
+    "1/2",
+    "1/3",
+    "2/3",
+    "1/6"
+   ],
+   "a": 0
+  },
+  {
+   "s": 1,
+   "en": "An article bought for ₹500 is sold for ₹600. The profit percent is",
+   "hi": "₹500 में खरीदी गई वस्तु ₹600 में बेची जाती है। लाभ प्रतिशत है",
+   "o": [
+    "20%",
+    "16⅔%",
+    "25%",
+    "10%"
+   ],
+   "a": 0
+  },
+  {
+   "s": 1,
+   "en": "The simple interest on ₹2000 at 5% per annum for 3 years is",
+   "hi": "₹2000 पर 5% वार्षिक दर से 3 वर्ष का साधारण ब्याज है",
+   "o": [
+    "₹300",
+    "₹330",
+    "₹250",
+    "₹200"
+   ],
+   "a": 0
+  },
+  {
+   "s": 1,
+   "en": "₹360 is divided in the ratio 2 : 3 : 4. The smallest share is",
+   "hi": "₹360 को 2 : 3 : 4 के अनुपात में बाँटा जाता है। सबसे छोटा हिस्सा है",
+   "o": [
+    "₹80",
+    "₹40",
+    "₹160",
+    "₹120"
+   ],
+   "a": 0
+  },
+  {
+   "s": 1,
+   "en": "A can do a piece of work in 10 days and B can do it in 15 days. Working together, they will finish it in",
+   "hi": "A किसी कार्य को 10 दिन में और B उसे 15 दिन में कर सकता है। साथ मिलकर वे उसे कितने दिन में पूरा करेंगे?",
+   "o": [
+    "5 days",
+    "25 days",
+    "6 days",
+    "12 days"
+   ],
+   "a": 2
+  },
+  {
+   "s": 1,
+   "en": "A train 120 m long crosses a pole in 6 seconds. Its speed is",
+   "hi": "120 मीटर लंबी एक रेलगाड़ी एक खंभे को 6 सेकंड में पार करती है। उसकी चाल है",
+   "o": [
+    "60 km/h",
+    "20 km/h",
+    "86.4 km/h",
+    "72 km/h"
+   ],
+   "a": 3
+  },
+  {
+   "s": 1,
+   "en": "The average of five numbers is 20. If the sum of four of them is 76, the fifth number is",
+   "hi": "पाँच संख्याओं का औसत 20 है। यदि उनमें से चार का योग 76 हो, तो पाँचवीं संख्या है",
+   "o": [
+    "20",
+    "26",
+    "24",
+    "96"
+   ],
+   "a": 2
+  },
+  {
+   "s": 1,
+   "en": "If a + b = 7 and ab = 12, then a² + b² =",
+   "hi": "यदि a + b = 7 तथा ab = 12 हो, तो a² + b² =",
+   "o": [
+    "49",
+    "37",
+    "25",
+    "13"
+   ],
+   "a": 2
+  },
+  {
+   "s": 1,
+   "en": "The value of √0.0064 is",
+   "hi": "√0.0064 का मान है",
+   "o": [
+    "0.008",
+    "0.64",
+    "0.8",
+    "0.08"
+   ],
+   "a": 3
+  },
+  {
+   "s": 2,
+   "en": "A solution turns red litmus paper blue. Its pH is most likely",
+   "hi": "कोई विलयन लाल लिटमस पत्र को नीला कर देता है। उसका pH संभवतः है",
+   "o": [
+    "10",
+    "2",
+    "7",
+    "5"
+   ],
+   "a": 0
+  },
+  {
+   "s": 2,
+   "en": "The chemical formula of baking soda is",
+   "hi": "बेकिंग सोडा का रासायनिक सूत्र है",
+   "o": [
+    "Na₂CO₃",
+    "NaOH",
+    "NaHCO₃",
+    "NaCl"
+   ],
+   "a": 2
+  },
+  {
+   "s": 2,
+   "en": "Which gas is evolved when zinc reacts with dilute hydrochloric acid?",
+   "hi": "जस्ता (जिंक) तनु हाइड्रोक्लोरिक अम्ल से अभिक्रिया करने पर कौन-सी गैस निकलती है?",
+   "o": [
+    "Carbon dioxide (कार्बन डाइऑक्साइड)",
+    "Hydrogen (हाइड्रोजन)",
+    "Oxygen (ऑक्सीजन)",
+    "Chlorine (क्लोरीन)"
+   ],
+   "a": 1
+  },
+  {
+   "s": 2,
+   "en": "Which of the following metals is the most reactive?",
+   "hi": "निम्नलिखित धातुओं में सबसे अधिक अभिक्रियाशील कौन-सी है?",
+   "o": [
+    "Sodium (सोडियम)",
+    "Zinc (जस्ता)",
+    "Iron (लोहा)",
+    "Copper (ताँबा)"
+   ],
+   "a": 0
+  },
+  {
+   "s": 2,
+   "en": "The general formula of alkanes is",
+   "hi": "एल्केन का सामान्य सूत्र है",
+   "o": [
+    "CₙHₙ",
+    "CₙH₂ₙ₋₂",
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ"
+   ],
+   "a": 2
+  },
+  {
+   "s": 2,
+   "en": "The main constituent of natural gas is",
+   "hi": "प्राकृतिक गैस का मुख्य घटक है",
+   "o": [
+    "Methane (मेथेन)",
+    "Butane (ब्यूटेन)",
+    "Propane (प्रोपेन)",
+    "Ethane (एथेन)"
+   ],
+   "a": 0
+  },
+  {
+   "s": 2,
+   "en": "Sodium (atomic number 11) belongs to which group of the periodic table?",
+   "hi": "सोडियम (परमाणु क्रमांक 11) आवर्त सारणी के किस समूह में है?",
+   "o": [
+    "Group 17 (समूह 17)",
+    "Group 1 (समूह 1)",
+    "Group 2 (समूह 2)",
+    "Group 18 (समूह 18)"
+   ],
+   "a": 1
+  },
+  {
+   "s": 2,
+   "en": "The potential difference across a resistor is 12 V and the current through it is 3 A. Its resistance is",
+   "hi": "किसी प्रतिरोधक के सिरों के बीच विभवांतर 12 V है और उसमें धारा 3 A है। उसका प्रतिरोध है",
+   "o": [
+    "36 Ω",
+    "9 Ω",
+    "0.25 Ω",
+    "4 Ω"
+   ],
+   "a": 3
+  },
+  {
+   "s": 2,
+   "en": "The focal length of a concave mirror whose radius of curvature is 20 cm is",
+   "hi": "20 सेमी वक्रता त्रिज्या वाले अवतल दर्पण की फोकस दूरी है",
+   "o": [
+    "10 cm",
+    "20 cm",
+    "40 cm",
+    "5 cm"
+   ],
+   "a": 0
+  },
+  {
+   "s": 2,
+   "en": "Which lens is used to correct myopia (short-sightedness)?",
+   "hi": "निकट-दृष्टि दोष (मायोपिया) को दूर करने के लिए किस लेंस का उपयोग किया जाता है?",
+   "o": [
+    "Bifocal lens (द्विफोकसी लेंस)",
+    "Plane glass (समतल काँच)",
+    "Concave lens (अवतल लेंस)",
+    "Convex lens (उत्तल लेंस)"
+   ],
+   "a": 2
+  },
+  {
+   "s": 2,
+   "en": "The splitting of white light into its seven colours on passing through a prism is called",
+   "hi": "प्रिज़्म से गुज़रने पर श्वेत प्रकाश के सात रंगों में बँट जाने की घटना कहलाती है",
+   "o": [
+    "Scattering (प्रकीर्णन)",
+    "Reflection (परावर्तन)",
+    "Interference (व्यतिकरण)",
+    "Dispersion (वर्ण-विक्षेपण)"
+   ],
+   "a": 3
+  },
+  {
+   "s": 2,
+   "en": "Which device converts mechanical energy into electrical energy?",
+   "hi": "कौन-सा उपकरण यांत्रिक ऊर्जा को विद्युत ऊर्जा में बदलता है?",
+   "o": [
+    "Galvanometer (धारामापी)",
+    "Generator (जनित्र)",
+    "Transformer (ट्रांसफॉर्मर)",
+    "Electric motor (विद्युत मोटर)"
+   ],
+   "a": 1
+  },
+  {
+   "s": 2,
+   "en": "The commercial unit of electrical energy is",
+   "hi": "विद्युत ऊर्जा की व्यावसायिक इकाई है",
+   "o": [
+    "Joule (जूल)",
+    "Ampere (एम्पियर)",
+    "Watt (वाट)",
+    "Kilowatt-hour (किलोवाट-घंटा)"
+   ],
+   "a": 3
+  },
+  {
+   "s": 2,
+   "en": "Photosynthesis takes place in which part of a plant cell?",
+   "hi": "पादप कोशिका के किस भाग में प्रकाश-संश्लेषण होता है?",
+   "o": [
+    "Nucleus (केंद्रक)",
+    "Mitochondria (माइटोकॉन्ड्रिया)",
+    "Ribosome (राइबोसोम)",
+    "Chloroplast (हरितलवक)"
+   ],
+   "a": 3
+  },
+  {
+   "s": 2,
+   "en": "Which part of the human brain controls balance and posture of the body?",
+   "hi": "मानव मस्तिष्क का कौन-सा भाग शरीर का संतुलन और मुद्रा नियंत्रित करता है?",
+   "o": [
+    "Hypothalamus (हाइपोथैलेमस)",
+    "Cerebellum (अनुमस्तिष्क)",
+    "Medulla (मेडुला)",
+    "Cerebrum (प्रमस्तिष्क)"
+   ],
+   "a": 1
+  },
+  {
+   "s": 2,
+   "en": "Which hormone regulates the blood sugar level in the human body?",
+   "hi": "मानव शरीर में रक्त शर्करा के स्तर को कौन-सा हार्मोन नियंत्रित करता है?",
+   "o": [
+    "Adrenaline (एड्रिनलीन)",
+    "Thyroxine (थायरॉक्सिन)",
+    "Insulin (इंसुलिन)",
+    "Oestrogen (एस्ट्रोजन)"
+   ],
+   "a": 2
+  },
+  {
+   "s": 2,
+   "en": "In human females, fertilisation normally takes place in the",
+   "hi": "मानव मादा में निषेचन सामान्यतः कहाँ होता है?",
+   "o": [
+    "Vagina (योनि)",
+    "Fallopian tube (अंडवाहिनी)",
+    "Ovary (अंडाशय)",
+    "Uterus (गर्भाशय)"
+   ],
+   "a": 1
+  },
+  {
+   "s": 2,
+   "en": "Who is known as the 'Father of Genetics'?",
+   "hi": "'आनुवंशिकी के जनक' किसे कहा जाता है?",
+   "o": [
+    "Charles Darwin (चार्ल्स डार्विन)",
+    "Louis Pasteur (लुई पाश्चर)",
+    "Gregor Mendel (ग्रेगर मेंडल)",
+    "Robert Hooke (रॉबर्ट हुक)"
+   ],
+   "a": 2
+  },
+  {
+   "s": 2,
+   "en": "The ozone layer protects the Earth from",
+   "hi": "ओज़ोन परत पृथ्वी को किससे बचाती है?",
+   "o": [
+    "Cosmic dust (ब्रह्मांडीय धूल)",
+    "Ultraviolet radiation (पराबैंगनी विकिरण)",
+    "Infrared radiation (अवरक्त विकिरण)",
+    "Sound waves (ध्वनि तरंगें)"
+   ],
+   "a": 1
+  },
+  {
+   "s": 2,
+   "en": "According to the 10 percent law, how much energy is transferred from one trophic level to the next?",
+   "hi": "10 प्रतिशत नियम के अनुसार एक पोषी स्तर से अगले स्तर में कितनी ऊर्जा स्थानांतरित होती है?",
+   "o": [
+    "About 50% (लगभग 50%)",
+    "About 1% (लगभग 1%)",
+    "About 90% (लगभग 90%)",
+    "About 10% (लगभग 10%)"
+   ],
+   "a": 3
+  },
+  {
+   "s": 3,
+   "en": "In which district of Bihar did Mahatma Gandhi launch his first Satyagraha in India in 1917?",
+   "hi": "1917 में महात्मा गांधी ने भारत में अपना पहला सत्याग्रह बिहार के किस जिले में शुरू किया?",
+   "o": [
+    "Gaya (गया)",
+    "Saran (सारण)",
+    "Bhagalpur (भागलपुर)",
+    "Champaran (चंपारण)"
+   ],
+   "a": 3
+  },
+  {
+   "s": 3,
+   "en": "The Jallianwala Bagh massacre took place in the year",
+   "hi": "जलियाँवाला बाग हत्याकांड किस वर्ष हुआ था?",
+   "o": [
+    "1857",
+    "1922",
+    "1919",
+    "1930"
+   ],
+   "a": 2
+  },
+  {
+   "s": 3,
+   "en": "Who is known as the architect of the unification of Germany?",
+   "hi": "जर्मनी के एकीकरण का शिल्पकार किसे माना जाता है?",
+   "o": [
+    "Otto von Bismarck (ओटो वॉन बिस्मार्क)",
+    "Giuseppe Mazzini (ज्युसेपे मेत्सिनी)",
+    "Napoleon Bonaparte (नेपोलियन बोनापार्ट)",
+    "Count Cavour (काउंट कावूर)"
+   ],
+   "a": 0
+  },
+  {
+   "s": 3,
+   "en": "The French Revolution began in the year",
+   "hi": "फ्रांसीसी क्रांति किस वर्ष शुरू हुई?",
+   "o": [
+    "1776",
+    "1815",
+    "1789",
+    "1848"
+   ],
+   "a": 2
+  },
+  {
+   "s": 3,
+   "en": "Which type of soil is considered best for the cultivation of cotton?",
+   "hi": "कपास की खेती के लिए सबसे उपयुक्त मिट्टी कौन-सी मानी जाती है?",
+   "o": [
+    "Alluvial soil (जलोढ़ मिट्टी)",
+    "Black soil (काली मिट्टी)",
+    "Laterite soil (लैटेराइट मिट्टी)",
+    "Desert soil (मरुस्थलीय मिट्टी)"
+   ],
+   "a": 1
+  },
+  {
+   "s": 3,
+   "en": "Which river is known as the 'Sorrow of Bihar'?",
+   "hi": "कौन-सी नदी 'बिहार का शोक' कहलाती है?",
+   "o": [
+    "Gandak (गंडक)",
+    "Kosi (कोसी)",
+    "Falgu (फल्गु)",
+    "Son (सोन)"
+   ],
+   "a": 1
+  },
+  {
+   "s": 3,
+   "en": "Which is the best quality iron ore, having the highest iron content?",
+   "hi": "सबसे अधिक लौह-अंश वाला सर्वोत्तम किस्म का लौह अयस्क कौन-सा है?",
+   "o": [
+    "Siderite (साइडेराइट)",
+    "Hematite (हेमेटाइट)",
+    "Magnetite (मैग्नेटाइट)",
+    "Limonite (लिमोनाइट)"
+   ],
+   "a": 2
+  },
+  {
+   "s": 3,
+   "en": "Which of the following is a Kharif crop?",
+   "hi": "निम्नलिखित में से कौन-सी खरीफ की फसल है?",
+   "o": [
+    "Paddy (धान)",
+    "Gram (चना)",
+    "Mustard (सरसों)",
+    "Wheat (गेहूँ)"
+   ],
+   "a": 0
+  },
+  {
+   "s": 3,
+   "en": "Solar energy is an example of which type of resource?",
+   "hi": "सौर ऊर्जा किस प्रकार का संसाधन है?",
+   "o": [
+    "Renewable (नवीकरणीय)",
+    "Fossil (जीवाश्म)",
+    "Non-renewable (अनवीकरणीय)",
+    "Exhaustible (समाप्य)"
+   ],
+   "a": 0
+  },
+  {
+   "s": 3,
+   "en": "Which state is the largest producer of sugarcane in India?",
+   "hi": "भारत में गन्ने का सबसे बड़ा उत्पादक राज्य कौन-सा है?",
+   "o": [
+    "Punjab (पंजाब)",
+    "Odisha (ओडिशा)",
+    "Uttar Pradesh (उत्तर प्रदेश)",
+    "Kerala (केरल)"
+   ],
+   "a": 2
+  },
+  {
+   "s": 3,
+   "en": "Who is the head of the State in India?",
+   "hi": "भारत में राज्य का प्रमुख (राष्ट्र-प्रमुख) कौन होता है?",
+   "o": [
+    "The Speaker (लोकसभा अध्यक्ष)",
+    "The President (राष्ट्रपति)",
+    "The Chief Justice (मुख्य न्यायाधीश)",
+    "The Prime Minister (प्रधानमंत्री)"
+   ],
+   "a": 1
+  },
+  {
+   "s": 3,
+   "en": "'Defence' is a subject included in which list of the Indian Constitution?",
+   "hi": "'रक्षा' विषय भारतीय संविधान की किस सूची में शामिल है?",
+   "o": [
+    "State List (राज्य सूची)",
+    "Concurrent List (समवर्ती सूची)",
+    "Residuary List (अवशिष्ट सूची)",
+    "Union List (संघ सूची)"
+   ],
+   "a": 3
+  },
+  {
+   "s": 3,
+   "en": "What is the minimum age to vote in elections in India?",
+   "hi": "भारत में चुनाव में मतदान करने की न्यूनतम आयु कितनी है?",
+   "o": [
+    "16 years (16 वर्ष)",
+    "25 years (25 वर्ष)",
+    "21 years (21 वर्ष)",
+    "18 years (18 वर्ष)"
+   ],
+   "a": 3
+  },
+  {
+   "s": 3,
+   "en": "The 73rd Constitutional Amendment is related to",
+   "hi": "73वाँ संविधान संशोधन किससे संबंधित है?",
+   "o": [
+    "Right to Education (शिक्षा का अधिकार)",
+    "Panchayati Raj (पंचायती राज)",
+    "Municipalities (नगरपालिकाएँ)",
+    "Fundamental Rights (मौलिक अधिकार)"
+   ],
+   "a": 1
+  },
+  {
+   "s": 3,
+   "en": "The Human Development Report is published by",
+   "hi": "मानव विकास रिपोर्ट कौन प्रकाशित करता है?",
+   "o": [
+    "IMF (अंतर्राष्ट्रीय मुद्रा कोष)",
+    "UNDP (संयुक्त राष्ट्र विकास कार्यक्रम)",
+    "World Bank (विश्व बैंक)",
+    "WTO (विश्व व्यापार संगठन)"
+   ],
+   "a": 1
+  },
+  {
+   "s": 3,
+   "en": "Which institution is the central bank of India?",
+   "hi": "भारत का केंद्रीय बैंक कौन-सा है?",
+   "o": [
+    "State Bank of India (भारतीय स्टेट बैंक)",
+    "Reserve Bank of India (भारतीय रिज़र्व बैंक)",
+    "Securities Board (प्रतिभूति बोर्ड)",
+    "NITI Aayog (नीति आयोग)"
+   ],
+   "a": 1
+  },
+  {
+   "s": 3,
+   "en": "Agriculture belongs to which sector of the economy?",
+   "hi": "कृषि अर्थव्यवस्था के किस क्षेत्रक में आती है?",
+   "o": [
+    "Primary sector (प्राथमिक क्षेत्रक)",
+    "Secondary sector (द्वितीयक क्षेत्रक)",
+    "Quaternary sector (चतुर्थक क्षेत्रक)",
+    "Tertiary sector (तृतीयक क्षेत्रक)"
+   ],
+   "a": 0
+  },
+  {
+   "s": 3,
+   "en": "Per capita income is calculated by dividing",
+   "hi": "प्रति व्यक्ति आय किसे विभाजित करके निकाली जाती है?",
+   "o": [
+    "Total population by total income (कुल जनसंख्या को कुल आय से)",
+    "Total savings by total expenditure (कुल बचत को कुल व्यय से)",
+    "Total national income by total population (कुल राष्ट्रीय आय को कुल जनसंख्या से)",
+    "Total exports by total imports (कुल निर्यात को कुल आयात से)"
+   ],
+   "a": 2
+  },
+  {
+   "s": 3,
+   "en": "Who gave the slogan 'Tum mujhe khoon do, main tumhe azadi dunga'?",
+   "hi": "'तुम मुझे खून दो, मैं तुम्हें आज़ादी दूँगा' का नारा किसने दिया?",
+   "o": [
+    "Subhas Chandra Bose (सुभाष चंद्र बोस)",
+    "Lala Lajpat Rai (लाला लाजपत राय)",
+    "Bhagat Singh (भगत सिंह)",
+    "Bal Gangadhar Tilak (बाल गंगाधर तिलक)"
+   ],
+   "a": 0
+  },
+  {
+   "s": 3,
+   "en": "Pataliputra, the ancient capital of the Mauryan Empire, is the present-day city of",
+   "hi": "मौर्य साम्राज्य की प्राचीन राजधानी पाटलिपुत्र आज किस शहर के रूप में स्थित है?",
+   "o": [
+    "Rajgir (राजगीर)",
+    "Patna (पटना)",
+    "Gaya (गया)",
+    "Muzaffarpur (मुजफ्फरपुर)"
+   ],
+   "a": 1
+  },
+  {
+   "s": 4,
+   "en": "She ___ to school every day.",
+   "hi": "She ___ to school every day.",
+   "o": [
+    "go",
+    "goes",
+    "gone",
+    "going"
+   ],
+   "a": 1
+  },
+  {
+   "s": 4,
+   "en": "I have been living in this city ___ 2015.",
+   "hi": "I have been living in this city ___ 2015.",
+   "o": [
+    "for",
+    "since",
+    "from",
+    "by"
+   ],
+   "a": 1
+  },
+  {
+   "s": 4,
+   "en": "Choose the word closest in meaning to 'RAPID'.",
+   "hi": "Choose the word closest in meaning to 'RAPID'.",
+   "o": [
+    "Quick",
+    "Slow",
+    "Weak",
+    "Late"
+   ],
+   "a": 0
+  },
+  {
+   "s": 4,
+   "en": "Choose the word opposite in meaning to 'ANCIENT'.",
+   "hi": "Choose the word opposite in meaning to 'ANCIENT'.",
+   "o": [
+    "Modern",
+    "Antique",
+    "Old",
+    "Historic"
+   ],
+   "a": 0
+  },
+  {
+   "s": 4,
+   "en": "He is ___ honest man.",
+   "hi": "He is ___ honest man.",
+   "o": [
+    "an",
+    "a",
+    "no article needed",
+    "the"
+   ],
+   "a": 0
+  },
+  {
+   "s": 4,
+   "en": "He is very good ___ mathematics.",
+   "hi": "He is very good ___ mathematics.",
+   "o": [
+    "in",
+    "at",
+    "with",
+    "on"
+   ],
+   "a": 1
+  },
+  {
+   "s": 4,
+   "en": "Choose the passive voice of: 'She writes a letter.'",
+   "hi": "Choose the passive voice of: 'She writes a letter.'",
+   "o": [
+    "A letter was written by her.",
+    "A letter is being written by her.",
+    "A letter has been written by her.",
+    "A letter is written by her."
+   ],
+   "a": 3
+  },
+  {
+   "s": 4,
+   "en": "Choose the correct indirect speech: He said, \"I am happy.\"",
+   "hi": "Choose the correct indirect speech: He said, \"I am happy.\"",
+   "o": [
+    "He said that she was happy.",
+    "He said that he will be happy.",
+    "He said that I am happy.",
+    "He said that he was happy."
+   ],
+   "a": 3
+  },
+  {
+   "s": 4,
+   "en": "Choose the correctly spelt word.",
+   "hi": "Choose the correctly spelt word.",
+   "o": [
+    "Neccessary",
+    "Neccesary",
+    "Necesary",
+    "Necessary"
+   ],
+   "a": 3
+  },
+  {
+   "s": 4,
+   "en": "What does the idiom 'a piece of cake' mean?",
+   "hi": "What does the idiom 'a piece of cake' mean?",
+   "o": [
+    "A sweet dish",
+    "A very easy task",
+    "A small gift",
+    "A difficult problem"
+   ],
+   "a": 1
+  },
+  {
+   "s": 4,
+   "en": "One word for 'a person who studies the stars and planets':",
+   "hi": "One word for 'a person who studies the stars and planets':",
+   "o": [
+    "Astrologer",
+    "Botanist",
+    "Geologist",
+    "Astronomer"
+   ],
+   "a": 3
+  },
+  {
+   "s": 4,
+   "en": "They ___ football when it started to rain.",
+   "hi": "They ___ football when it started to rain.",
+   "o": [
+    "were playing",
+    "are playing",
+    "play",
+    "have played"
+   ],
+   "a": 0
+  },
+  {
+   "s": 4,
+   "en": "He worked very hard ___ he failed.",
+   "hi": "He worked very hard ___ he failed.",
+   "o": [
+    "but",
+    "so",
+    "because",
+    "and"
+   ],
+   "a": 0
+  },
+  {
+   "s": 4,
+   "en": "Neither of the two boys ___ present in the class.",
+   "hi": "Neither of the two boys ___ present in the class.",
+   "o": [
+    "are",
+    "were",
+    "was",
+    "have been"
+   ],
+   "a": 2
+  },
+  {
+   "s": 4,
+   "en": "You can swim, ___?",
+   "hi": "You can swim, ___?",
+   "o": [
+    "can't you",
+    "can you",
+    "do you",
+    "don't you"
+   ],
+   "a": 0
+  },
+  {
+   "s": 4,
+   "en": "She is the ___ girl in our class.",
+   "hi": "She is the ___ girl in our class.",
+   "o": [
+    "tallest",
+    "taller",
+    "tall",
+    "more tall"
+   ],
+   "a": 0
+  },
+  {
+   "s": 4,
+   "en": "What does the phrasal verb 'look after' mean?",
+   "hi": "What does the phrasal verb 'look after' mean?",
+   "o": [
+    "Look down on",
+    "Search for",
+    "Wait for",
+    "Take care of"
+   ],
+   "a": 3
+  },
+  {
+   "s": 4,
+   "en": "The news ___ good.",
+   "hi": "The news ___ good.",
+   "o": [
+    "are",
+    "is",
+    "have been",
+    "were"
+   ],
+   "a": 1
+  },
+  {
+   "s": 4,
+   "en": "If I ___ a bird, I would fly to you.",
+   "hi": "If I ___ a bird, I would fly to you.",
+   "o": [
+    "was",
+    "were",
+    "will be",
+    "am"
+   ],
+   "a": 1
+  },
+  {
+   "s": 4,
+   "en": "Choose the meaning of 'BENEVOLENT'.",
+   "hi": "Choose the meaning of 'BENEVOLENT'.",
+   "o": [
+    "Cruel",
+    "Lazy",
+    "Kind and generous",
+    "Proud"
+   ],
+   "a": 2
+  },
+  {
+   "s": 5,
+   "en": "Find the next number in the series: 2, 6, 12, 20, 30, ?",
+   "hi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 2, 6, 12, 20, 30, ?",
+   "o": [
+    "36",
+    "48",
+    "40",
+    "42"
+   ],
+   "a": 3
+  },
+  {
+   "s": 5,
+   "en": "Find the next letter in the series: A, C, E, G, ?",
+   "hi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: A, C, E, G, ?",
+   "o": [
+    "K",
+    "J",
+    "I",
+    "H"
+   ],
+   "a": 2
+  },
+  {
+   "s": 5,
+   "en": "Choose the odd one out.",
+   "hi": "बेमेल (विषम) चुनिए।",
+   "o": [
+    "Apple (सेब)",
+    "Potato (आलू)",
+    "Mango (आम)",
+    "Banana (केला)"
+   ],
+   "a": 1
+  },
+  {
+   "s": 5,
+   "en": "Doctor : Hospital :: Teacher : ?",
+   "hi": "डॉक्टर : अस्पताल :: शिक्षक : ?",
+   "o": [
+    "Market (बाज़ार)",
+    "School (विद्यालय)",
+    "Court (न्यायालय)",
+    "Station (स्टेशन)"
+   ],
+   "a": 1
+  },
+  {
+   "s": 5,
+   "en": "If A = 1, B = 2, C = 3, ... then the code for CAT is 24 (3 + 1 + 20). What is the code for DOG?",
+   "hi": "यदि A = 1, B = 2, C = 3, ... हो, तो CAT का कूट 24 (3 + 1 + 20) है। DOG का कूट क्या होगा?",
+   "o": [
+    "24",
+    "26",
+    "28",
+    "27"
+   ],
+   "a": 1
+  },
+  {
+   "s": 5,
+   "en": "Pointing to a man, Ravi said, \"He is the son of my father's only son.\" How is the man related to Ravi?",
+   "hi": "एक व्यक्ति की ओर इशारा करते हुए रवि ने कहा, \"वह मेरे पिता के इकलौते पुत्र का पुत्र है।\" वह व्यक्ति रवि का क्या लगता है?",
+   "o": [
+    "Brother (भाई)",
+    "Son (पुत्र)",
+    "Nephew (भतीजा)",
+    "Father (पिता)"
+   ],
+   "a": 1
+  },
+  {
+   "s": 5,
+   "en": "A man walks 3 km east and then 4 km north. How far is he from the starting point?",
+   "hi": "एक व्यक्ति 3 किमी पूर्व की ओर और फिर 4 किमी उत्तर की ओर चलता है। वह प्रारंभिक बिंदु से कितनी दूर है?",
+   "o": [
+    "1 km",
+    "7 km",
+    "5 km",
+    "12 km"
+   ],
+   "a": 2
+  },
+  {
+   "s": 5,
+   "en": "In a row, Ram is 7th from the left and 10th from the right. How many persons are there in the row?",
+   "hi": "एक पंक्ति में राम बाएँ से 7वें और दाएँ से 10वें स्थान पर है। पंक्ति में कुल कितने व्यक्ति हैं?",
+   "o": [
+    "15",
+    "16",
+    "17",
+    "18"
+   ],
+   "a": 1
+  },
+  {
+   "s": 5,
+   "en": "What is the angle between the hour hand and the minute hand of a clock at 3:00?",
+   "hi": "घड़ी में 3:00 बजे घंटे की सुई और मिनट की सुई के बीच का कोण कितना होता है?",
+   "o": [
+    "60°",
+    "90°",
+    "120°",
+    "180°"
+   ],
+   "a": 1
+  },
+  {
+   "s": 5,
+   "en": "If today is Monday, which day will it be after 10 days?",
+   "hi": "यदि आज सोमवार है, तो 10 दिन बाद कौन-सा दिन होगा?",
+   "o": [
+    "Friday (शुक्रवार)",
+    "Wednesday (बुधवार)",
+    "Thursday (गुरुवार)",
+    "Tuesday (मंगलवार)"
+   ],
+   "a": 2
+  }
+ ]
+}
